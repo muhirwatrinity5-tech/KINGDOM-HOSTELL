@@ -1,0 +1,66 @@
+h1{
+    font-weight: bolder;
+    text-align: center;
+    font-size: 50px;
+    background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)) url(kingdom/kingnear.jpg)
+}
+p1{
+    font-weight: bold;
+text-align: center;
+align-items: center;
+
+
+font-size: 18pt;
+}
+h3{
+    text-align: center;
+    font-size: 30px;
+}
+section{
+    background-color: rgba(102, 101, 101, 0.3);
+    border: 2px solid red;
+    border-radius: 10px;
+}
+div{
+     background-color: rgba(60, 184, 70, 0.4);
+    border: 2px solid red;
+    border-radius: 10px;
+    text-align: center;
+}
+aside{
+    background-color: black;
+    border-radius: 20px;
+    color: white;
+    
+}
+#2{
+    text-align: center;
+}
+body{
+    background-color: lightslategray;
+    border: 3px solid black;
+    border-radius: 15px;
+    background-attachment: fixed;
+}
+    aside{
+        font-size: 15pt;
+        background-color: rgba(14, 0, 0, 0.6);
+        background-size: cover;
+        background: center;
+
+        border-radius: 25pt;
+        
+        display: inline-flex;
+        
+        padding: 10px;
+        text-decoration: none;
+        
+        
+       
+        
+        
+        
+    }
+    aside:hover{
+        background-color: grey;
+        box-shadow: 0 10px 20px rgb(136, 255, 0);}

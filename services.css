@@ -1,0 +1,61 @@
+header {
+    font-size: 25pt;
+    color: gold;
+    text-align: center;
+}
+body{
+    background-image: url(kingdom/kinggate.jpg);
+    display: block;
+    height: 100vh;
+    background-size: cover;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    font-size: 20pt;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+
+}
+div{
+    background-color: rgba(0, 3, 0, 0.7);
+    border-radius: 20pt;
+}
+h3{
+    color: gold;
+}
+ p1{
+    
+    color: greenyellow
+}
+p2{
+    
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+    align-items: center;
+    margin-left: 10px;
+    color: red;
+    
+}
+    aside{
+        font-size: 15pt;
+        background-color: rgba(14, 0, 0, 0.6);
+        background-size: cover;
+        background: center;
+
+        border-radius: 25pt;
+        
+        display: inline-flex;
+        
+        padding: 10px;
+        
+        
+       
+        
+        
+        
+    }
+    aside:hover{
+        background-color: grey;
+        box-shadow: 0 10px 20px rgb(136, 255, 0);
